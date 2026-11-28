@@ -1,0 +1,17 @@
+{
+  "id": "hg-example-kit",
+  "name": "HG 1/144 Example Kit",
+  "grade": "HG",
+  "scale": "1/144",
+  "manualUrl": "https://manual.bandai-hobby.net/",
+  "runners": [
+    {
+      "id": "A",
+      "image": "/runners/hg-example-kit-A.png",
+      "note": "",
+      "parts": [
+        { "number": "A 1", "name": "Head", "page": 3 }
+      ]
+    }
+  ]
+}

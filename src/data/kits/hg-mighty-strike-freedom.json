@@ -1,0 +1,918 @@
+{
+ "id": "hg-mighty-strike-freedom",
+ "name": "HG 1/144 Mighty Strike Freedom Gundam",
+ "grade": "HG",
+ "scale": "1/144",
+ "manualUrl": "https://manual.bandai-hobby.net/",
+ "dataNotes": "Part numbers and sections read by eye from the manual. The section is the assembly section where the part first appears; some parts are used again elsewhere (for example B1-1 hands).",
+ "runners": [
+  {
+   "id": "A",
+   "image": "/runners/hg-mighty-strike-freedom-A.png",
+   "note": "",
+   "parts": [
+    {
+     "number": "A 1",
+     "name": "Body",
+     "page": 3,
+     "usage": "/steps/hg-mighty-strike-freedom/A-1.jpg"
+    },
+    {
+     "number": "A 2",
+     "name": "Legs",
+     "page": 5,
+     "usage": "/steps/hg-mighty-strike-freedom/A-2.jpg"
+    },
+    {
+     "number": "A 3",
+     "name": "Legs",
+     "page": 5,
+     "usage": "/steps/hg-mighty-strike-freedom/A-3.jpg"
+    },
+    {
+     "number": "A 4",
+     "name": "Arms",
+     "page": 4,
+     "usage": "/steps/hg-mighty-strike-freedom/A-4.jpg"
+    },
+    {
+     "number": "A 5",
+     "name": "Legs",
+     "page": 5
+    },
+    {
+     "number": "A 6",
+     "name": "Head",
+     "page": 3,
+     "usage": "/steps/hg-mighty-strike-freedom/A-6.jpg"
+    },
+    {
+     "number": "A 7",
+     "name": "Weapons",
+     "page": 11
+    },
+    {
+     "number": "A 8",
+     "name": "Body",
+     "page": 3,
+     "usage": "/steps/hg-mighty-strike-freedom/A-8.jpg"
+    },
+    {
+     "number": "A 9",
+     "name": "Body",
+     "page": 3,
+     "usage": "/steps/hg-mighty-strike-freedom/A-9.jpg"
+    },
+    {
+     "number": "A 10",
+     "name": "Body",
+     "page": 3,
+     "usage": "/steps/hg-mighty-strike-freedom/A-10.jpg"
+    },
+    {
+     "number": "A 11",
+     "name": "Arms",
+     "page": 4,
+     "usage": "/steps/hg-mighty-strike-freedom/A-11.jpg"
+    },
+    {
+     "number": "A 12",
+     "name": "Legs",
+     "page": 5,
+     "usage": "/steps/hg-mighty-strike-freedom/A-12.jpg"
+    },
+    {
+     "number": "A 13",
+     "name": "Waist",
+     "page": 4,
+     "usage": "/steps/hg-mighty-strike-freedom/A-13.jpg"
+    },
+    {
+     "number": "A 14",
+     "name": "Weapons",
+     "page": 9,
+     "usage": "/steps/hg-mighty-strike-freedom/A-14.jpg"
+    },
+    {
+     "number": "A 15",
+     "name": "Backpack",
+     "page": 6
+    },
+    {
+     "number": "A 16",
+     "name": "Railguns",
+     "page": 5,
+     "usage": "/steps/hg-mighty-strike-freedom/A-16.jpg"
+    },
+    {
+     "number": "A 17",
+     "name": "Weapons",
+     "page": 9,
+     "usage": "/steps/hg-mighty-strike-freedom/A-17.jpg"
+    },
+    {
+     "number": "A 18",
+     "name": "Weapons",
+     "page": 9,
+     "usage": "/steps/hg-mighty-strike-freedom/A-18.jpg"
+    },
+    {
+     "number": "A 19",
+     "name": "Weapons",
+     "page": 9,
+     "usage": "/steps/hg-mighty-strike-freedom/A-19.jpg"
+    },
+    {
+     "number": "A 20",
+     "name": "Weapons",
+     "page": 9,
+     "usage": "/steps/hg-mighty-strike-freedom/A-20.jpg"
+    },
+    {
+     "number": "A 21",
+     "name": "Weapons",
+     "page": 9,
+     "usage": "/steps/hg-mighty-strike-freedom/A-21.jpg"
+    },
+    {
+     "number": "A 22",
+     "name": "Weapons",
+     "page": 9
+    },
+    {
+     "number": "A 23",
+     "name": "Weapons",
+     "page": 9,
+     "usage": "/steps/hg-mighty-strike-freedom/A-23.jpg"
+    },
+    {
+     "number": "A 24",
+     "name": "Weapons",
+     "page": 9,
+     "usage": "/steps/hg-mighty-strike-freedom/A-24.jpg"
+    },
+    {
+     "number": "A 25",
+     "name": "Arms",
+     "page": 4
+    },
+    {
+     "number": "A 26",
+     "name": "Head",
+     "page": 3,
+     "usage": "/steps/hg-mighty-strike-freedom/A-26.jpg"
+    },
+    {
+     "number": "A 27",
+     "name": "Body",
+     "page": 3
+    },
+    {
+     "number": "A 28",
+     "name": "Waist",
+     "page": 4,
+     "usage": "/steps/hg-mighty-strike-freedom/A-28.jpg"
+    },
+    {
+     "number": "A 29",
+     "name": "Weapons",
+     "page": 9,
+     "usage": "/steps/hg-mighty-strike-freedom/A-29.jpg"
+    },
+    {
+     "number": "A 30",
+     "name": "Railguns",
+     "page": 5,
+     "usage": "/steps/hg-mighty-strike-freedom/A-30.jpg"
+    },
+    {
+     "number": "A 31",
+     "name": "Proud Defender",
+     "page": 7,
+     "usage": "/steps/hg-mighty-strike-freedom/A-31.jpg"
+    },
+    {
+     "number": "A 32",
+     "name": "Arms",
+     "page": 4,
+     "usage": "/steps/hg-mighty-strike-freedom/A-32.jpg"
+    },
+    {
+     "number": "A 33",
+     "name": "Head",
+     "page": 3,
+     "usage": "/steps/hg-mighty-strike-freedom/A-33.jpg"
+    }
+   ]
+  },
+  {
+   "id": "B1",
+   "image": "/runners/hg-mighty-strike-freedom-B1.png",
+   "note": "",
+   "parts": [
+    {
+     "number": "B1 1",
+     "name": "Arms",
+     "page": 4,
+     "usage": "/steps/hg-mighty-strike-freedom/B1-1.jpg"
+    },
+    {
+     "number": "B1 2",
+     "name": "Arms",
+     "page": 4,
+     "usage": "/steps/hg-mighty-strike-freedom/B1-2.jpg"
+    },
+    {
+     "number": "B1 3",
+     "name": "Arms",
+     "page": 4,
+     "usage": "/steps/hg-mighty-strike-freedom/B1-3.jpg"
+    },
+    {
+     "number": "B1 4",
+     "name": "Arms",
+     "page": 4
+    },
+    {
+     "number": "B1 5",
+     "name": "Arms",
+     "page": 4
+    },
+    {
+     "number": "B1 6",
+     "name": "Arms",
+     "page": 3,
+     "usage": "/steps/hg-mighty-strike-freedom/B1-6.jpg"
+    },
+    {
+     "number": "B1 7",
+     "name": "Arms",
+     "page": 3,
+     "usage": "/steps/hg-mighty-strike-freedom/B1-7.jpg"
+    },
+    {
+     "number": "B1 8",
+     "name": "Arms",
+     "page": 4,
+     "usage": "/steps/hg-mighty-strike-freedom/B1-8.jpg"
+    },
+    {
+     "number": "B1 9",
+     "name": "Arms",
+     "page": 4,
+     "usage": "/steps/hg-mighty-strike-freedom/B1-9.jpg"
+    },
+    {
+     "number": "B1 10",
+     "name": "Arms",
+     "page": 3,
+     "usage": "/steps/hg-mighty-strike-freedom/B1-10.jpg"
+    },
+    {
+     "number": "B1 11",
+     "name": "Arms",
+     "page": 3,
+     "usage": "/steps/hg-mighty-strike-freedom/B1-11.jpg"
+    },
+    {
+     "number": "B1 12",
+     "name": "Head",
+     "page": 3,
+     "usage": "/steps/hg-mighty-strike-freedom/B1-12.jpg"
+    },
+    {
+     "number": "B1 13",
+     "name": "Head",
+     "page": 3,
+     "usage": "/steps/hg-mighty-strike-freedom/B1-13.jpg"
+    },
+    {
+     "number": "B1 14",
+     "name": "Head",
+     "page": 3,
+     "usage": "/steps/hg-mighty-strike-freedom/B1-14.jpg"
+    },
+    {
+     "number": "B1 15",
+     "name": "Head",
+     "page": 3
+    },
+    {
+     "number": "B1 16",
+     "name": "Weapons",
+     "page": 9,
+     "usage": "/steps/hg-mighty-strike-freedom/B1-16.jpg"
+    },
+    {
+     "number": "B1 17",
+     "name": "Weapons",
+     "page": 9,
+     "usage": "/steps/hg-mighty-strike-freedom/B1-17.jpg"
+    },
+    {
+     "number": "B1 18",
+     "name": "Body",
+     "page": 3,
+     "usage": "/steps/hg-mighty-strike-freedom/B1-18.jpg"
+    },
+    {
+     "number": "B1 19",
+     "name": "Body",
+     "page": 3,
+     "usage": "/steps/hg-mighty-strike-freedom/B1-19.jpg"
+    }
+   ]
+  },
+  {
+   "id": "B2",
+   "image": "/runners/hg-mighty-strike-freedom-B2.png",
+   "note": "",
+   "parts": [
+    {
+     "number": "B2 20",
+     "name": "Legs",
+     "page": 5,
+     "usage": "/steps/hg-mighty-strike-freedom/B2-20.jpg"
+    },
+    {
+     "number": "B2 21",
+     "name": "Legs",
+     "page": 5,
+     "usage": "/steps/hg-mighty-strike-freedom/B2-21.jpg"
+    },
+    {
+     "number": "B2 22",
+     "name": "Waist",
+     "page": 4
+    },
+    {
+     "number": "B2 23",
+     "name": "Legs",
+     "page": 5,
+     "usage": "/steps/hg-mighty-strike-freedom/B2-23.jpg"
+    },
+    {
+     "number": "B2 24",
+     "name": "Legs",
+     "page": 5,
+     "usage": "/steps/hg-mighty-strike-freedom/B2-24.jpg"
+    },
+    {
+     "number": "B2 25",
+     "name": "Legs",
+     "page": 5
+    },
+    {
+     "number": "B2 26",
+     "name": "Legs",
+     "page": 5,
+     "usage": "/steps/hg-mighty-strike-freedom/B2-26.jpg"
+    },
+    {
+     "number": "B2 27",
+     "name": "Legs",
+     "page": 5
+    },
+    {
+     "number": "B2 28",
+     "name": "Railguns",
+     "page": 5,
+     "usage": "/steps/hg-mighty-strike-freedom/B2-28.jpg"
+    },
+    {
+     "number": "B2 29",
+     "name": "Railguns",
+     "page": 5,
+     "usage": "/steps/hg-mighty-strike-freedom/B2-29.jpg"
+    },
+    {
+     "number": "B2 30",
+     "name": "Weapons",
+     "page": 10,
+     "usage": "/steps/hg-mighty-strike-freedom/B2-30.jpg"
+    },
+    {
+     "number": "B2 31",
+     "name": "Legs",
+     "page": 5,
+     "usage": "/steps/hg-mighty-strike-freedom/B2-31.jpg"
+    },
+    {
+     "number": "B2 32",
+     "name": "Railguns",
+     "page": 6,
+     "usage": "/steps/hg-mighty-strike-freedom/B2-32.jpg"
+    },
+    {
+     "number": "B2 33",
+     "name": "Railguns",
+     "page": 6,
+     "usage": "/steps/hg-mighty-strike-freedom/B2-33.jpg"
+    },
+    {
+     "number": "B2 34",
+     "name": "Waist",
+     "page": 4,
+     "usage": "/steps/hg-mighty-strike-freedom/B2-34.jpg"
+    },
+    {
+     "number": "B2 35",
+     "name": "Waist",
+     "page": 4
+    },
+    {
+     "number": "B2 36",
+     "name": "Railguns",
+     "page": 6,
+     "usage": "/steps/hg-mighty-strike-freedom/B2-36.jpg"
+    },
+    {
+     "number": "B2 37",
+     "name": "Railguns",
+     "page": 6,
+     "usage": "/steps/hg-mighty-strike-freedom/B2-37.jpg"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "image": "/runners/hg-mighty-strike-freedom-C.png",
+   "note": "",
+   "parts": [
+    {
+     "number": "C 1",
+     "name": "Proud Defender",
+     "page": 7,
+     "usage": "/steps/hg-mighty-strike-freedom/C-1.jpg"
+    },
+    {
+     "number": "C 2",
+     "name": "Proud Defender",
+     "page": 7,
+     "usage": "/steps/hg-mighty-strike-freedom/C-2.jpg"
+    },
+    {
+     "number": "C 3",
+     "name": "Proud Defender",
+     "page": 8,
+     "usage": "/steps/hg-mighty-strike-freedom/C-3.jpg"
+    },
+    {
+     "number": "C 4",
+     "name": "Body",
+     "page": 3,
+     "usage": "/steps/hg-mighty-strike-freedom/C-4.jpg"
+    },
+    {
+     "number": "C 5",
+     "name": "Body",
+     "page": 3
+    },
+    {
+     "number": "C 6",
+     "name": "Body",
+     "page": 3,
+     "usage": "/steps/hg-mighty-strike-freedom/C-6.jpg"
+    },
+    {
+     "number": "C 7",
+     "name": "Legs",
+     "page": 5,
+     "usage": "/steps/hg-mighty-strike-freedom/C-7.jpg"
+    },
+    {
+     "number": "C 8",
+     "name": "Legs",
+     "page": 5,
+     "usage": "/steps/hg-mighty-strike-freedom/C-8.jpg"
+    },
+    {
+     "number": "C 9",
+     "name": "Legs",
+     "page": 5,
+     "usage": "/steps/hg-mighty-strike-freedom/C-9.jpg"
+    },
+    {
+     "number": "C 10",
+     "name": "Legs",
+     "page": 5,
+     "usage": "/steps/hg-mighty-strike-freedom/C-10.jpg"
+    },
+    {
+     "number": "C 11",
+     "name": "Legs",
+     "page": 5,
+     "usage": "/steps/hg-mighty-strike-freedom/C-11.jpg"
+    },
+    {
+     "number": "C 12",
+     "name": "Arms",
+     "page": 4,
+     "usage": "/steps/hg-mighty-strike-freedom/C-12.jpg"
+    },
+    {
+     "number": "C 13",
+     "name": "Arms",
+     "page": 4,
+     "usage": "/steps/hg-mighty-strike-freedom/C-13.jpg"
+    },
+    {
+     "number": "C 14",
+     "name": "Arms",
+     "page": 4,
+     "usage": "/steps/hg-mighty-strike-freedom/C-14.jpg"
+    },
+    {
+     "number": "C 15",
+     "name": "Arms",
+     "page": 4
+    },
+    {
+     "number": "C 16",
+     "name": "Arms",
+     "page": 4,
+     "usage": "/steps/hg-mighty-strike-freedom/C-16.jpg"
+    },
+    {
+     "number": "C 17",
+     "name": "Arms",
+     "page": 4,
+     "usage": "/steps/hg-mighty-strike-freedom/C-17.jpg"
+    },
+    {
+     "number": "C 18",
+     "name": "Arms",
+     "page": 4,
+     "usage": "/steps/hg-mighty-strike-freedom/C-18.jpg"
+    },
+    {
+     "number": "C 19",
+     "name": "Proud Defender",
+     "page": 8,
+     "usage": "/steps/hg-mighty-strike-freedom/C-19.jpg"
+    },
+    {
+     "number": "C 20",
+     "name": "Proud Defender",
+     "page": 8,
+     "usage": "/steps/hg-mighty-strike-freedom/C-20.jpg"
+    },
+    {
+     "number": "C 21",
+     "name": "Proud Defender",
+     "page": 8,
+     "usage": "/steps/hg-mighty-strike-freedom/C-21.jpg"
+    },
+    {
+     "number": "C 22",
+     "name": "Proud Defender",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "image": "/runners/hg-mighty-strike-freedom-D.png",
+   "note": "",
+   "parts": [
+    {
+     "number": "D 1",
+     "name": "Waist",
+     "page": 4,
+     "usage": "/steps/hg-mighty-strike-freedom/D-1.jpg"
+    },
+    {
+     "number": "D 2",
+     "name": "Waist",
+     "page": 4,
+     "usage": "/steps/hg-mighty-strike-freedom/D-2.jpg"
+    },
+    {
+     "number": "D 3",
+     "name": "Waist",
+     "page": 4,
+     "usage": "/steps/hg-mighty-strike-freedom/D-3.jpg"
+    },
+    {
+     "number": "D 4",
+     "name": "Legs",
+     "page": 5,
+     "usage": "/steps/hg-mighty-strike-freedom/D-4.jpg"
+    },
+    {
+     "number": "D 5",
+     "name": "Legs",
+     "page": 5
+    },
+    {
+     "number": "D 6",
+     "name": "Legs",
+     "page": 5,
+     "usage": "/steps/hg-mighty-strike-freedom/D-6.jpg"
+    },
+    {
+     "number": "D 7",
+     "name": "Legs",
+     "page": 5,
+     "usage": "/steps/hg-mighty-strike-freedom/D-7.jpg"
+    },
+    {
+     "number": "D 8",
+     "name": "Legs",
+     "page": 5
+    },
+    {
+     "number": "D 9",
+     "name": "Legs",
+     "page": 5,
+     "usage": "/steps/hg-mighty-strike-freedom/D-9.jpg"
+    },
+    {
+     "number": "D 10",
+     "name": "Body",
+     "page": 3,
+     "usage": "/steps/hg-mighty-strike-freedom/D-10.jpg"
+    },
+    {
+     "number": "D 11",
+     "name": "Body",
+     "page": 3,
+     "usage": "/steps/hg-mighty-strike-freedom/D-11.jpg"
+    },
+    {
+     "number": "D 12",
+     "name": "Body",
+     "page": 3,
+     "usage": "/steps/hg-mighty-strike-freedom/D-12.jpg"
+    },
+    {
+     "number": "D 13",
+     "name": "Arms",
+     "page": 3,
+     "usage": "/steps/hg-mighty-strike-freedom/D-13.jpg"
+    },
+    {
+     "number": "D 14",
+     "name": "Arms",
+     "page": 4,
+     "usage": "/steps/hg-mighty-strike-freedom/D-14.jpg"
+    },
+    {
+     "number": "D 15",
+     "name": "Arms",
+     "page": 4
+    },
+    {
+     "number": "D 16",
+     "name": "Arms",
+     "page": 4,
+     "usage": "/steps/hg-mighty-strike-freedom/D-16.jpg"
+    }
+   ]
+  },
+  {
+   "id": "E1",
+   "image": "/runners/hg-mighty-strike-freedom-E1.png",
+   "note": "",
+   "parts": [
+    {
+     "number": "E1 1",
+     "name": "Legs",
+     "page": 5,
+     "usage": "/steps/hg-mighty-strike-freedom/E1-1.jpg"
+    },
+    {
+     "number": "E1 2",
+     "name": "Head",
+     "page": 3,
+     "usage": "/steps/hg-mighty-strike-freedom/E1-2.jpg"
+    },
+    {
+     "number": "E1 3",
+     "name": "Body",
+     "page": 3,
+     "usage": "/steps/hg-mighty-strike-freedom/E1-3.jpg"
+    },
+    {
+     "number": "E1 4",
+     "name": "Body",
+     "page": 3
+    },
+    {
+     "number": "E1 5",
+     "name": "Body",
+     "page": 3
+    },
+    {
+     "number": "E1 6",
+     "name": "Body",
+     "page": 3,
+     "usage": "/steps/hg-mighty-strike-freedom/E1-6.jpg"
+    },
+    {
+     "number": "E1 7",
+     "name": "Railguns",
+     "page": 5,
+     "usage": "/steps/hg-mighty-strike-freedom/E1-7.jpg"
+    },
+    {
+     "number": "E1 8",
+     "name": "Railguns",
+     "page": 5,
+     "usage": "/steps/hg-mighty-strike-freedom/E1-8.jpg"
+    },
+    {
+     "number": "E1 9",
+     "name": "Proud Defender",
+     "page": 7,
+     "usage": "/steps/hg-mighty-strike-freedom/E1-9.jpg"
+    },
+    {
+     "number": "E1 10",
+     "name": "Legs",
+     "page": 5,
+     "usage": "/steps/hg-mighty-strike-freedom/E1-10.jpg"
+    },
+    {
+     "number": "E1 11",
+     "name": "Backpack",
+     "page": 6,
+     "usage": "/steps/hg-mighty-strike-freedom/E1-11.jpg"
+    },
+    {
+     "number": "E1 12",
+     "name": "Arms",
+     "page": 4,
+     "usage": "/steps/hg-mighty-strike-freedom/E1-12.jpg"
+    },
+    {
+     "number": "E1 13",
+     "name": "Railguns",
+     "page": 5,
+     "usage": "/steps/hg-mighty-strike-freedom/E1-13.jpg"
+    },
+    {
+     "number": "E1 14",
+     "name": "Railguns",
+     "page": 5,
+     "usage": "/steps/hg-mighty-strike-freedom/E1-14.jpg"
+    }
+   ]
+  },
+  {
+   "id": "F1",
+   "image": "/runners/hg-mighty-strike-freedom-F1.png",
+   "note": "",
+   "parts": [
+    {
+     "number": "F1 1",
+     "name": "Proud Defender",
+     "page": 7,
+     "usage": "/steps/hg-mighty-strike-freedom/F1-1.jpg"
+    },
+    {
+     "number": "F1 2",
+     "name": "Proud Defender",
+     "page": 7,
+     "usage": "/steps/hg-mighty-strike-freedom/F1-2.jpg"
+    },
+    {
+     "number": "F1 3",
+     "name": "Proud Defender",
+     "page": 7,
+     "usage": "/steps/hg-mighty-strike-freedom/F1-3.jpg"
+    },
+    {
+     "number": "F1 4",
+     "name": "Proud Defender",
+     "page": 7,
+     "usage": "/steps/hg-mighty-strike-freedom/F1-4.jpg"
+    },
+    {
+     "number": "F1 5",
+     "name": "Proud Defender",
+     "page": 8
+    },
+    {
+     "number": "F1 6",
+     "name": "Proud Defender",
+     "page": 7,
+     "usage": "/steps/hg-mighty-strike-freedom/F1-6.jpg"
+    },
+    {
+     "number": "F1 7",
+     "name": "Proud Defender",
+     "page": 7,
+     "usage": "/steps/hg-mighty-strike-freedom/F1-7.jpg"
+    }
+   ]
+  },
+  {
+   "id": "F2",
+   "image": "/runners/hg-mighty-strike-freedom-F2.png",
+   "note": "",
+   "parts": [
+    {
+     "number": "F2 2",
+     "name": "Proud Defender",
+     "page": 7,
+     "usage": "/steps/hg-mighty-strike-freedom/F2-2.jpg"
+    },
+    {
+     "number": "F2 3",
+     "name": "Proud Defender",
+     "page": 7,
+     "usage": "/steps/hg-mighty-strike-freedom/F2-3.jpg"
+    },
+    {
+     "number": "F2 4",
+     "name": "Proud Defender",
+     "page": 7,
+     "usage": "/steps/hg-mighty-strike-freedom/F2-4.jpg"
+    },
+    {
+     "number": "F2 5",
+     "name": "Proud Defender",
+     "page": 8
+    },
+    {
+     "number": "F2 6",
+     "name": "Proud Defender",
+     "page": 7,
+     "usage": "/steps/hg-mighty-strike-freedom/F2-6.jpg"
+    },
+    {
+     "number": "F2 7",
+     "name": "Proud Defender",
+     "page": 7,
+     "usage": "/steps/hg-mighty-strike-freedom/F2-7.jpg"
+    },
+    {
+     "number": "F2 8",
+     "name": "Proud Defender",
+     "page": 6
+    },
+    {
+     "number": "F2 9",
+     "name": "Proud Defender",
+     "page": 6,
+     "usage": "/steps/hg-mighty-strike-freedom/F2-9.jpg"
+    },
+    {
+     "number": "F2 10",
+     "name": "Proud Defender",
+     "page": 6,
+     "usage": "/steps/hg-mighty-strike-freedom/F2-10.jpg"
+    },
+    {
+     "number": "F2 11",
+     "name": "Proud Defender",
+     "page": 6,
+     "usage": "/steps/hg-mighty-strike-freedom/F2-11.jpg"
+    }
+   ]
+  },
+  {
+   "id": "H1",
+   "image": "/runners/hg-mighty-strike-freedom-H1.png",
+   "note": "",
+   "parts": [
+    {
+     "number": "H1 1",
+     "name": "Weapons",
+     "page": 11
+    },
+    {
+     "number": "H1 2",
+     "name": "Head",
+     "page": 3,
+     "usage": "/steps/hg-mighty-strike-freedom/H1-2.jpg"
+    }
+   ]
+  },
+  {
+   "id": "G1",
+   "image": "/runners/hg-mighty-strike-freedom-G1.png",
+   "note": "",
+   "parts": [
+    {
+     "number": "G1 1",
+     "name": "Proud Defender",
+     "page": 7
+    }
+   ]
+  },
+  {
+   "id": "SB-13",
+   "image": "/runners/hg-mighty-strike-freedom-SB-13.png",
+   "note": "",
+   "parts": [
+    {
+     "number": "SB-13 1",
+     "name": "Weapons",
+     "page": 10
+    }
+   ]
+  }
+ ]
+}

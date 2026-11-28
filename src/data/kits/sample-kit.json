@@ -1,0 +1,29 @@
+{
+  "id": "sample-kit",
+  "name": "Sample kit (placeholder data)",
+  "grade": "HG",
+  "scale": "1/144",
+  "manualUrl": "",
+  "placeholder": true,
+  "runners": [
+    {
+      "id": "A",
+      "image": "",
+      "note": "Placeholder runner. Replace with a real runner from your manual.",
+      "parts": [
+        { "number": "A1", "name": "Placeholder head part", "step": 1, "qty": 1 },
+        { "number": "A2", "name": "Placeholder chest part", "step": 2, "qty": 1 },
+        { "number": "A10", "name": "Placeholder shoulder part", "step": 5, "qty": 2 }
+      ]
+    },
+    {
+      "id": "B",
+      "image": "",
+      "note": "",
+      "parts": [
+        { "number": "B1", "name": "Placeholder arm part", "step": 4, "qty": 2 },
+        { "number": "B12", "name": "Placeholder foot part", "step": 7, "qty": 2 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.env.local
+.vercel
+.DS_Store
+*.log
+# Bandai manual PDFs are copyrighted: keep them on your machine, not in the repo
+manuals/
+*.pdf
